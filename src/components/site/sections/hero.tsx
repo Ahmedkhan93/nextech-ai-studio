@@ -36,8 +36,8 @@ export function Hero() {
               data-reveal
               className="reveal reveal-delay-1 mt-6 font-display text-[2.6rem] font-bold leading-[1.03] tracking-tight text-white sm:text-6xl lg:text-[4.15rem]"
             >
-              Build Smarter.{" "}
-              <span className="gradient-text">Automate Everything.</span>
+              Transform Your Business{" "}
+              <span className="gradient-text">With AI.</span>
             </h1>
 
             <p
