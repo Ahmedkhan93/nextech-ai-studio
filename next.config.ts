@@ -1,28 +1,18 @@
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
+  // Static export — the built site is a set of plain HTML/CSS/JS files in `out/`,
+  // ready to deploy to Cloudflare Pages (or any static host) with no server.
+  output: "export",
   reactCompiler: true,
-  cacheComponents:false,
+  cacheComponents: false,
   images: {
-    unoptimized: process.env.NODE_ENV === 'development',
-    remotePatterns: [
-      {
-        protocol: 'https',
-        hostname: '**',
-      },
-      {
-        protocol: 'http',
-        hostname: '**',
-      },
-    ],
+    unoptimized: true,
   },
   // removing this will lead to preview issues within ideavo iframe.
-  allowedDevOrigins: ['**.app', '**.dev', '**.ai'],
+  allowedDevOrigins: ["**.app", "**.dev", "**.ai"],
   typescript: {
     ignoreBuildErrors: true,
-  },
-  eslint: {
-    ignoreDuringBuilds: true,
   },
   turbopack: {
     rules: {
