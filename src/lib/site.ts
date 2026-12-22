@@ -11,9 +11,9 @@ export const siteConfig = {
   description:
     "NEXTECH AI Automation Studio helps businesses implement AI, automate operations, build intelligent software and scale faster with custom AI agents, process automation and SaaS platforms.",
   url: "https://nextech.ai",
-  email: "hello@nextechai.studio",
-  whatsappNumber: "919000000000",
-  whatsappDisplay: "+91 90000 00000",
+  email: "nextech.ai.studio@gmail.com",
+  whatsappNumber: "917875817536",
+  whatsappDisplay: "+91 78758 17536",
   location: "Remote-first • Working worldwide",
   hours: "Mon – Sat, 10:00 – 19:00 IST",
 } as const;
