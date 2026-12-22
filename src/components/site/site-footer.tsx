@@ -137,7 +137,7 @@ export function SiteFooter() {
           </p>
           <p className="flex items-center gap-2">
             <span className="pulse-dot inline-block h-1.5 w-1.5 rounded-full bg-cyan-400" />
-            {siteConfig.tagline}
+            {siteConfig.name}
           </p>
         </div>
       </div>

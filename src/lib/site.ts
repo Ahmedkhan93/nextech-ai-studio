@@ -7,7 +7,7 @@
 export const siteConfig = {
   name: "NEXTECH AI AUTOMATION STUDIO",
   shortName: "NEXTECH",
-  tagline: "Build Smarter. Automate Everything.",
+  tagline: "Build Smarter. Automate Everything For Your Business",
   description:
     "NEXTECH AI Automation Studio helps businesses implement AI, automate operations, build intelligent software and scale faster with custom AI agents, process automation and SaaS platforms.",
   url: "https://nextech.ai",
