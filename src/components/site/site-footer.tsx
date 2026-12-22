@@ -24,8 +24,8 @@ export function SiteFooter() {
               </span>
             </div>
             <p className="mt-5 max-w-sm text-sm leading-relaxed text-ink-300">
-              {siteConfig.tagline} We help businesses implement AI, automate
-              operations, build intelligent software and scale faster.
+              We help businesses implement AI, automate operations, build
+              intelligent software and scale faster.
             </p>
             <div className="mt-6 flex flex-wrap gap-3">
               <a
@@ -137,7 +137,7 @@ export function SiteFooter() {
           </p>
           <p className="flex items-center gap-2">
             <span className="pulse-dot inline-block h-1.5 w-1.5 rounded-full bg-cyan-400" />
-            {siteConfig.tagline}
+            {siteConfig.name}
           </p>
         </div>
       </div>

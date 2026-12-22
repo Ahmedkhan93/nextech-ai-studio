@@ -21,7 +21,7 @@ export function CtaBand() {
 
           <div className="relative">
             <h2 className="mx-auto max-w-3xl font-display text-3xl font-bold leading-tight tracking-tight text-white sm:text-4xl lg:text-5xl">
-              Build Smarter. <span className="gradient-text">Automate Everything.</span>
+              Ready to <span className="gradient-text">automate your operations?</span>
             </h2>
             <p className="mx-auto mt-5 max-w-2xl text-sm leading-relaxed text-ink-200 sm:text-base">
               A free consultation, a clear plan and an honest estimate — before

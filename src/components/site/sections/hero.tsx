@@ -25,14 +25,7 @@ export function Hero() {
       <div className="container-page relative">
         <div className="grid items-center gap-14 lg:grid-cols-[1.05fr_0.95fr] lg:gap-10">
           <div>
-            <div data-reveal className="reveal flex items-center gap-3">
-              <span className="h-px w-8 shrink-0 bg-gradient-to-r from-cyan-400 to-transparent sm:w-12" />
-              <p className="font-display text-[13px] font-semibold uppercase tracking-[0.26em] text-cyan-300 sm:text-[15px]">
-                {siteConfig.tagline}
-              </p>
-            </div>
-
-            <div data-reveal className="reveal mt-6">
+            <div data-reveal className="reveal">
               <span className="eyebrow">
                 <span className="pulse-dot inline-block h-1.5 w-1.5 rounded-full bg-cyan-400" />
                 AI Implementation &amp; Automation Studio
@@ -43,8 +36,8 @@ export function Hero() {
               data-reveal
               className="reveal reveal-delay-1 mt-6 font-display text-[2.6rem] font-bold leading-[1.03] tracking-tight text-white sm:text-6xl lg:text-[4.15rem]"
             >
-              Transform Your Business{" "}
-              <span className="gradient-text">With AI.</span>
+              Build Smarter.{" "}
+              <span className="gradient-text">Automate Everything.</span>
             </h1>
 
             <p
