@@ -32,13 +32,6 @@ export function Hero() {
               </p>
             </div>
 
-            <div data-reveal className="reveal mt-6">
-              <span className="eyebrow">
-                <span className="pulse-dot inline-block h-1.5 w-1.5 rounded-full bg-cyan-400" />
-                AI Implementation &amp; Automation Studio
-              </span>
-            </div>
-
             <h1
               data-reveal
               className="reveal reveal-delay-1 mt-6 font-display text-[2.6rem] font-bold leading-[1.03] tracking-tight text-white sm:text-6xl lg:text-[4.15rem]"

@@ -4,7 +4,7 @@ import { primaryNav, services, siteConfig, whatsappLink } from "@/lib/site";
 import { BrandMark } from "./brand-mark";
 
 export function SiteFooter() {
-  const year = 2025;
+  const year = 2027;
 
   return (
     <footer className="relative overflow-hidden border-t border-white/10 bg-navy-950">

@@ -28,7 +28,7 @@ const jetbrainsMono = JetBrains_Mono({
 export const metadata: Metadata = {
   metadataBase: new URL(siteConfig.url),
   title: {
-    default: `${siteConfig.name} | AI Implementation & Automation Agency`,
+    default: `${siteConfig.name} | AI Automation & Software Studio`,
     template: `%s | ${siteConfig.shortName}`,
   },
   description: siteConfig.description,
