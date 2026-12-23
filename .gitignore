@@ -115,3 +115,6 @@ $RECYCLE.BIN/
 .ideavo/project
 # next-agents-md
 .next-docs/
+
+# local deployment bundle
+/nextech-ai-studio-deploy.zip
