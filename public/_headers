@@ -1,27 +1,32 @@
-/*
-  Cloudflare Pages headers
-  ------------------------
-  Static assets are served with a long cache lifetime, HTML is always
-  revalidated, and baseline security headers are applied to every response.
-*/
+# Cloudflare Pages headers
+# Static assets get a long cache lifetime; HTML is always revalidated.
+# Note: Cloudflare's _headers format supports "#" comments only — no /* */ blocks.
 
+# Baseline security headers on every response
 /*
   X-Frame-Options: SAMEORIGIN
   X-Content-Type-Options: nosniff
   Referrer-Policy: strict-origin-when-cross-origin
   Permissions-Policy: geolocation=(), microphone=(), camera=()
-  Strict-Transport-Security: max-age=31536000; includeSubDomains; preload
+  Strict-Transport-Security: max-age=31536000; includeSubDomains
   X-XSS-Protection: 0
-*/
 
-/*
+# Hashed build assets never change
+/_next/static/*
   Cache-Control: public, max-age=31536000, immutable
-  /_next/static/*
-  /favicon.ico
-*/
 
-/*
+/favicon.ico
+  Cache-Control: public, max-age=31536000, immutable
+
+/icon.svg
+  Cache-Control: public, max-age=31536000, immutable
+
+# HTML is always revalidated so deploys appear instantly
+/
   Cache-Control: public, max-age=0, must-revalidate
-  /
-  /index.html
-*/
+
+/index.html
+  Cache-Control: public, max-age=0, must-revalidate
+
+/404.html
+  Cache-Control: public, max-age=0, must-revalidate
